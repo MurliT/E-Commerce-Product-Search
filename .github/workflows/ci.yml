@@ -1,0 +1,28 @@
+name: Build C++ Backend
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build server with Make
+        run: make
+
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build server with MinGW g++
+        shell: cmd
+        run: |
+          g++ -O3 -std=c++17 backend/src/main.cpp backend/src/dsa_engine.cpp dsa/trie.cpp dsa/inverted_index.cpp dsa/hash_map.cpp dsa/bst.cpp dsa/heap.cpp dsa/graph.cpp dsa/sorter.cpp dsa/ranking.cpp dsa/kmeans.cpp -Ibackend/include -Idsa -lws2_32 -o server.exe

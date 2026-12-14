@@ -1,0 +1,32 @@
+[
+  {
+    "productId": 1,
+    "user": "Alex Turner",
+    "rating": 5,
+    "comment": "Incredible build quality and lighting fast performance. The 4K screen is magnificent for programming and video editing."
+  },
+  {
+    "productId": 1,
+    "user": "Sarah Jenkins",
+    "rating": 4,
+    "comment": "Great laptop overall. Battery lasts about 7 hours under heavy workload."
+  },
+  {
+    "productId": 2,
+    "user": "David Miller",
+    "rating": 5,
+    "comment": "Runs Cyberpunk and Flight Simulator at 120 FPS smoothly! Thermal cooling is whisper quiet."
+  },
+  {
+    "productId": 3,
+    "user": "Elena Rostova",
+    "rating": 5,
+    "comment": "The active noise cancellation completely blocks out engine noise on flights. Highly recommend!"
+  },
+  {
+    "productId": 4,
+    "user": "Marcus Vance",
+    "rating": 4,
+    "comment": "Satisfying mechanical click sound and smooth keystrokes. RGB customization software works well."
+  }
+]

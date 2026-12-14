@@ -1,0 +1,36 @@
+# Compiled binaries and build artifacts
+server
+server.exe
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+
+# C/C++ debug & build directories
+build/
+cmake-build-*/
+Debug/
+Release/
+x64/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
